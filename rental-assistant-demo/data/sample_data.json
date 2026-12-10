@@ -1,0 +1,18 @@
+{
+  "reservations": [
+    {"id": "R-5521", "customer": "Maria Lopez", "vehicle": "Toyota Camry 2024", "pickup": "2026-12-12 10:00", "return": "2026-12-15 10:00", "location": "123 Main St lot"},
+    {"id": "R-5530", "customer": "Kenji Sato", "vehicle": "Honda Civic", "pickup": "2026-12-08 09:00", "return": "2026-12-11 18:00", "location": "123 Main St lot"},
+    {"id": "R-5535", "customer": "David Chen", "vehicle": "Jeep Wrangler", "pickup": "2026-12-09 12:00", "return": "2026-12-12 12:00", "location": "123 Main St lot"},
+    {"id": "R-5538", "customer": "Ana Souza", "vehicle": "Nissan Altima", "pickup": "2026-12-14 08:00", "return": "2026-12-16 08:00", "location": "123 Main St lot"},
+    {"id": "R-5540", "customer": "John Miller", "vehicle": "Ford Escape", "pickup": "2026-12-13 09:00", "return": "2026-12-17 09:00", "location": "123 Main St lot"}
+  ],
+  "past_rentals": {"Maria Lopez": 2},
+  "messages": [
+    {"id": "M-101", "customer": "Maria Lopez", "reservation": "R-5521", "text": "Hi! What time can I pick up the Camry tomorrow?"},
+    {"id": "M-102", "customer": "Kenji Sato", "reservation": "R-5530", "text": "明日の返却時間を確認したいです。"},
+    {"id": "M-103", "customer": "David Chen", "reservation": "R-5535", "text": "There's a scratch on the bumper that was already there. Will I be charged?"},
+    {"id": "M-104", "customer": "Ana Souza", "reservation": "R-5538", "text": "Posso pedir reembolso se cancelar hoje?"},
+    {"id": "M-105", "customer": "John Miller", "reservation": "R-5540", "text": "Just booked, thanks! Anything I should know?"},
+    {"id": "M-101", "customer": "Maria Lopez", "reservation": "R-5521", "text": "Hi! What time can I pick up the Camry tomorrow?"}
+  ]
+}
